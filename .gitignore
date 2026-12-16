@@ -40,3 +40,8 @@ htmlcov/
 # Local environment files
 .env
 .env.*
+
+# Project data: the example .qet projects and their exports are not published
+*CCASGEN*
+*.qet
+*.sqlite
